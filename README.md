@@ -27,10 +27,10 @@ I'm particularly interested in AI-native development and agentic coding workflow
 
 ---
 
-## 🔗 My Connected Technology Network
+## 🛠️ My Tech Stack
 
 <div align="center">
-  <img src="./assets/tech-stack-showcase.svg" width="100%" alt="Animated connected technology network with popping technology badges" />
+  <img src="./assets/tech-stack-showcase.svg" width="100%" alt="Animated technology logos connected in a glowing network" />
 </div>
 
 ## 🛠️ Technologies & Tools
