@@ -98,6 +98,6 @@ Explore more of my work, projects, and development experience.
 
 I'm always interested in connecting with developers, founders, and teams building meaningful products.
 
-\<p align="center">   \<a href="[https://github.com/benjaminbii](https://github.com/benjaminbii)">GitHub\</a> •   \<a href="[https://portfolio-lake-two-4yomoq0dnp.vercel.app](https://portfolio-lake-two-4yomoq0dnp.vercel.app)">Portfolio\</a> •   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">LinkedIn\</a> \</p>
+\<p align="center">   \<a href="[https://github.com/benjaminbii](https://github.com/benjaminbii)">GitHub\</a> •   \<a href="[https://portfolio-lake-two-4yomoq0dnp.vercel.app](https://portfolio-lake-two-4yomoq0dnp.vercel.app)">Portfolio\</a> •   \<a href="[https://www.linkedin.com/in/benjamin-bii-2259a8238/](https://www.linkedin.com/in/benjamin-bii-2259a8238/)">LinkedIn\</a> \</p>
 
 \<p align="center">   \<i>Building, learning, and shipping — one commit at a time. 🚀\</i> \</p>
