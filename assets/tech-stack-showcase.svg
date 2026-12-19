@@ -1,83 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 790" width="900" height="790" role="img" aria-labelledby="t d">
-<title id="t">Benjamin Bii — technology stack</title>
-<desc id="d">Technology logos orbit a central code symbol. Below, technologies are grouped into frontend, backend, data, AI and automation, and developer tools.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="680" viewBox="0 0 1000 680">
 <defs>
- <linearGradient id="edge"><stop stop-color="#36a3ff"/><stop offset=".52" stop-color="#8b72ff"/><stop offset="1" stop-color="#ff5478"/></linearGradient>
- <radialGradient id="core"><stop stop-color="#235aa0" stop-opacity=".62"/><stop offset="1" stop-color="#18223d" stop-opacity="0"/></radialGradient>
- <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#8ca4d8" opacity=".16"/></pattern>
- <filter id="soft"><feGaussianBlur stdDeviation="12"/></filter>
- <style>
- .head{font:700 15px 'Arial',sans-serif;letter-spacing:2px;fill:#8caeff}
- .sub{font:13px 'Arial',sans-serif;fill:#aebbd7}
- .category{font:700 12px 'Arial',sans-serif;letter-spacing:1.5px;fill:#75a8ff}
- .chiptext{font:13px 'Arial',sans-serif;fill:#eef2ff}
- .orbit{fill:none;stroke:url(#edge);stroke-opacity:.38;stroke-width:1.5;stroke-dasharray:3 8}
- .tech{font:600 11px 'Arial',sans-serif;fill:#f3f5ff;text-anchor:middle}
- .node{fill:#111a30;stroke:#6f8ec9;stroke-opacity:.7;stroke-width:1.2}
- </style>
+ <radialGradient id="bg"><stop stop-color="#1b2b50"/><stop offset="1" stop-color="#090f20"/></radialGradient>
+ <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1c4770"/><stop offset="1" stop-color="#38265f"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect width="900" height="790" rx="26" fill="#080d1b"/>
-<rect width="900" height="790" rx="26" fill="url(#dots)"/>
-<circle cx="100" cy="80" r="130" fill="#247bff" opacity=".10" filter="url(#soft)"/>
-<circle cx="810" cy="360" r="150" fill="#ff354f" opacity=".07" filter="url(#soft)"/>
-<text class="head" x="48" y="52">// technologies &amp; tools I build with</text>
-<text x="48" y="83" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#f4f6ff">A connected stack, always evolving.</text>
-<text class="sub" x="48" y="108">Frontend · Backend · Data · AI &amp; Automation · Shipping</text>
-<circle cx="450" cy="295" r="178" fill="url(#core)"/>
-<ellipse class="orbit" cx="450" cy="295" rx="380" ry="145" transform="rotate(-8 450 295)"/>
-<ellipse class="orbit" cx="450" cy="295" rx="285" ry="112" transform="rotate(13 450 295)"/>
-<ellipse class="orbit" cx="450" cy="295" rx="178" ry="72" transform="rotate(-24 450 295)"/>
-<circle cx="450" cy="295" r="45" fill="#101a30" stroke="url(#edge)" stroke-width="2"/>
-<text x="450" y="304" text-anchor="middle" font-family="monospace" font-size="27" font-weight="bold" fill="#f3f6ff">&lt;/&gt;</text>
-<g id="outer">
- <g><animateMotion dur="58s" repeatCount="indefinite" path="M 824 242 A 380 145 -8 1 1 76 348 A 380 145 -8 1 1 824 242"/><circle class="node" r="25"/><text class="tech" y="4">TS</text><text class="tech" y="42">TypeScript</text></g>
- <g><animateMotion dur="58s" begin="-7s" repeatCount="indefinite" path="M 824 242 A 380 145 -8 1 1 76 348 A 380 145 -8 1 1 824 242"/><circle class="node" r="25"/><text class="tech" y="4">JS</text><text class="tech" y="42">JavaScript</text></g>
- <g><animateMotion dur="58s" begin="-14s" repeatCount="indefinite" path="M 824 242 A 380 145 -8 1 1 76 348 A 380 145 -8 1 1 824 242"/><circle class="node" r="25"/><text class="tech" y="4">Py</text><text class="tech" y="42">Python</text></g>
- <g><animateMotion dur="58s" begin="-21s" repeatCount="indefinite" path="M 824 242 A 380 145 -8 1 1 76 348 A 380 145 -8 1 1 824 242"/><circle class="node" r="25"/><text class="tech" y="4">N</text><text class="tech" y="42">Node.js</text></g>
- <g><animateMotion dur="58s" begin="-28s" repeatCount="indefinite" path="M 824 242 A 380 145 -8 1 1 76 348 A 380 145 -8 1 1 824 242"/><circle class="node" r="25"/><text class="tech" y="4">R</text><text class="tech" y="42">React</text></g>
- <g><animateMotion dur="58s" begin="-35s" repeatCount="indefinite" path="M 824 242 A 380 145 -8 1 1 76 348 A 380 145 -8 1 1 824 242"/><circle class="node" r="25"/><text class="tech" y="4">N</text><text class="tech" y="42">Next.js</text></g>
- <g><animateMotion dur="58s" begin="-42s" repeatCount="indefinite" path="M 824 242 A 380 145 -8 1 1 76 348 A 380 145 -8 1 1 824 242"/><circle class="node" r="25"/><text class="tech" y="4">Pg</text><text class="tech" y="42">PostgreSQL</text></g>
- <g><animateMotion dur="58s" begin="-49s" repeatCount="indefinite" path="M 824 242 A 380 145 -8 1 1 76 348 A 380 145 -8 1 1 824 242"/><circle class="node" r="25"/><text class="tech" y="4">D</text><text class="tech" y="42">Docker</text></g>
+<rect width="1000" height="680" rx="30" fill="url(#bg)"/>
+<circle cx="115" cy="100" r="130" fill="#526bff" opacity=".10"/><circle cx="900" cy="570" r="160" fill="#00d4ff" opacity=".08"/>
+<text x="500" y="52" text-anchor="middle" fill="#91aef4" font-family="Arial,sans-serif" font-size="13" font-weight="bold" letter-spacing="3">MY TECHNOLOGY UNIVERSE</text>
+<text x="500" y="86" text-anchor="middle" fill="#f4f6ff" font-family="Arial,sans-serif" font-size="29" font-weight="bold">A stack in constant motion</text>
+<ellipse cx="500" cy="340" rx="340" ry="225" fill="none" stroke="#78a9ff" stroke-opacity=".26" stroke-width="1.5" stroke-dasharray="5 9"/>
+<ellipse cx="500" cy="340" rx="220" ry="140" fill="none" stroke="#9b8cff" stroke-opacity=".34" stroke-width="1.5" stroke-dasharray="4 8"/>
+<ellipse cx="500" cy="340" rx="110" ry="70" fill="none" stroke="#5ee7ff" stroke-opacity=".16" stroke-width="1" filter="url(#glow)"/>
+<g fill="#6de7ff" opacity=".7"><circle r="3"><animateMotion dur="32s" repeatCount="indefinite" path="M 500 115 A 340 225 0 1 1 500 565 A 340 225 0 1 1 500 115"/></circle><circle r="2.5"><animateMotion dur="23s" repeatCount="indefinite" path="M 500 200 A 220 140 0 1 1 500 480 A 220 140 0 1 1 500 200"/></circle></g>
+<g>
+ <rect x="366" y="280" width="268" height="120" rx="25" fill="url(#core)" stroke="#7bdcff" stroke-opacity=".7" stroke-width="1.5"/>
+ <rect x="377" y="291" width="246" height="98" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+ <circle cx="500" cy="316" r="7" fill="#63e6ff" filter="url(#glow)"/>
+ <text x="500" y="348" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="22" font-weight="bold">BENJAMIN BII</text>
+ <text x="500" y="373" text-anchor="middle" fill="#b9c9e9" font-family="Arial,sans-serif" font-size="13">FULL-STACK · AI · AUTOMATION</text>
 </g>
-<g id="middle">
- <g><animateMotion dur="46s" repeatCount="indefinite" path="M 728 332 A 285 112 13 1 0 172 258 A 285 112 13 1 0 728 332"/><circle class="node" r="23"/><text class="tech" y="4">Nest</text><text class="tech" y="39">NestJS</text></g>
- <g><animateMotion dur="46s" begin="-7.6s" repeatCount="indefinite" path="M 728 332 A 285 112 13 1 0 172 258 A 285 112 13 1 0 728 332"/><circle class="node" r="23"/><text class="tech" y="4">Ex</text><text class="tech" y="39">Express</text></g>
- <g><animateMotion dur="46s" begin="-15.3s" repeatCount="indefinite" path="M 728 332 A 285 112 13 1 0 172 258 A 285 112 13 1 0 728 332"/><circle class="node" r="23"/><text class="tech" y="4">DB</text><text class="tech" y="39">MongoDB</text></g>
- <g><animateMotion dur="46s" begin="-23s" repeatCount="indefinite" path="M 728 332 A 285 112 13 1 0 172 258 A 285 112 13 1 0 728 332"/><circle class="node" r="23"/><text class="tech" y="4">AI</text><text class="tech" y="39">OpenAI</text></g>
- <g><animateMotion dur="46s" begin="-30.6s" repeatCount="indefinite" path="M 728 332 A 285 112 13 1 0 172 258 A 285 112 13 1 0 728 332"/><circle class="node" r="23"/><text class="tech" y="4">Cl</text><text class="tech" y="39">Claude</text></g>
- <g><animateMotion dur="46s" begin="-38.3s" repeatCount="indefinite" path="M 728 332 A 285 112 13 1 0 172 258 A 285 112 13 1 0 728 332"/><circle class="node" r="23"/><text class="tech" y="4">X</text><text class="tech" y="39">Xano</text></g>
+<g>
+ <g><rect x="-59" y="-19" width="118" height="38" rx="12" fill="#263657" stroke="#61dafb"/><text x="0" y="5" text-anchor="middle" fill="#f2f5ff" font-family="Arial,sans-serif" font-size="14" font-weight="bold">React</text><animateMotion dur="32s" repeatCount="indefinite" path="M 500 115 A 340 225 0 1 1 500 565 A 340 225 0 1 1 500 115"/></g>
+ <g><rect x="-59" y="-19" width="118" height="38" rx="12" fill="#263657" stroke="#e8edf7"/><text x="0" y="5" text-anchor="middle" fill="#f2f5ff" font-family="Arial,sans-serif" font-size="14" font-weight="bold">Next.js</text><animateMotion dur="32s" begin="-4s" repeatCount="indefinite" path="M 500 115 A 340 225 0 1 1 500 565 A 340 225 0 1 1 500 115"/></g>
+ <g><rect x="-59" y="-19" width="118" height="38" rx="12" fill="#263657" stroke="#4f9cf7"/><text x="0" y="5" text-anchor="middle" fill="#f2f5ff" font-family="Arial,sans-serif" font-size="14" font-weight="bold">TypeScript</text><animateMotion dur="32s" begin="-8s" repeatCount="indefinite" path="M 500 115 A 340 225 0 1 1 500 565 A 340 225 0 1 1 500 115"/></g>
+ <g><rect x="-59" y="-19" width="118" height="38" rx="12" fill="#263657" stroke="#83cd29"/><text x="0" y="5" text-anchor="middle" fill="#f2f5ff" font-family="Arial,sans-serif" font-size="14" font-weight="bold">Node.js</text><animateMotion dur="32s" begin="-12s" repeatCount="indefinite" path="M 500 115 A 340 225 0 1 1 500 565 A 340 225 0 1 1 500 115"/></g>
+ <g><rect x="-59" y="-19" width="118" height="38" rx="12" fill="#263657" stroke="#e0234e"/><text x="0" y="5" text-anchor="middle" fill="#f2f5ff" font-family="Arial,sans-serif" font-size="14" font-weight="bold">NestJS</text><animateMotion dur="32s" begin="-16s" repeatCount="indefinite" path="M 500 115 A 340 225 0 1 1 500 565 A 340 225 0 1 1 500 115"/></g>
+ <g><rect x="-59" y="-19" width="118" height="38" rx="12" fill="#263657" stroke="#4b8bbe"/><text x="0" y="5" text-anchor="middle" fill="#f2f5ff" font-family="Arial,sans-serif" font-size="14" font-weight="bold">Postgres</text><animateMotion dur="32s" begin="-20s" repeatCount="indefinite" path="M 500 115 A 340 225 0 1 1 500 565 A 340 225 0 1 1 500 115"/></g>
+ <g><rect x="-59" y="-19" width="118" height="38" rx="12" fill="#263657" stroke="#ffd43b"/><text x="0" y="5" text-anchor="middle" fill="#f2f5ff" font-family="Arial,sans-serif" font-size="14" font-weight="bold">Python</text><animateMotion dur="32s" begin="-24s" repeatCount="indefinite" path="M 500 115 A 340 225 0 1 1 500 565 A 340 225 0 1 1 500 115"/></g>
+ <g><rect x="-59" y="-19" width="118" height="38" rx="12" fill="#263657" stroke="#44b78b"/><text x="0" y="5" text-anchor="middle" fill="#f2f5ff" font-family="Arial,sans-serif" font-size="14" font-weight="bold">Django</text><animateMotion dur="32s" begin="-28s" repeatCount="indefinite" path="M 500 115 A 340 225 0 1 1 500 565 A 340 225 0 1 1 500 115"/></g>
 </g>
-<g id="inner">
- <g><animateMotion dur="34s" repeatCount="indefinite" path="M 613 226 A 178 72 -24 1 1 287 364 A 178 72 -24 1 1 613 226"/><circle class="node" r="21"/><text class="tech" y="4">Cu</text><text class="tech" y="36">Cursor</text></g>
- <g><animateMotion dur="34s" begin="-8.5s" repeatCount="indefinite" path="M 613 226 A 178 72 -24 1 1 287 364 A 178 72 -24 1 1 613 226"/><circle class="node" r="21"/><text class="tech" y="4">n8n</text><text class="tech" y="36">n8n</text></g>
- <g><animateMotion dur="34s" begin="-17s" repeatCount="indefinite" path="M 613 226 A 178 72 -24 1 1 287 364 A 178 72 -24 1 1 613 226"/><circle class="node" r="21"/><text class="tech" y="4">B</text><text class="tech" y="36">Bubble</text></g>
- <g><animateMotion dur="34s" begin="-25.5s" repeatCount="indefinite" path="M 613 226 A 178 72 -24 1 1 287 364 A 178 72 -24 1 1 613 226"/><circle class="node" r="21"/><text class="tech" y="4">M</text><text class="tech" y="36">Make</text></g>
+<g>
+ <g><rect x="-58" y="-19" width="116" height="38" rx="12" fill="#263657" stroke="#74aa9c"/><text x="0" y="5" text-anchor="middle" fill="#f2f5ff" font-family="Arial,sans-serif" font-size="14" font-weight="bold">OpenAI</text><animateMotion dur="23s" repeatCount="indefinite" path="M 500 200 A 220 140 0 1 1 500 480 A 220 140 0 1 1 500 200"/></g>
+ <g><rect x="-58" y="-19" width="116" height="38" rx="12" fill="#263657" stroke="#d97757"/><text x="0" y="5" text-anchor="middle" fill="#f2f5ff" font-family="Arial,sans-serif" font-size="14" font-weight="bold">Claude</text><animateMotion dur="23s" begin="-3.8s" repeatCount="indefinite" path="M 500 200 A 220 140 0 1 1 500 480 A 220 140 0 1 1 500 200"/></g>
+ <g><rect x="-58" y="-19" width="116" height="38" rx="12" fill="#263657" stroke="#c7d2fe"/><text x="0" y="5" text-anchor="middle" fill="#f2f5ff" font-family="Arial,sans-serif" font-size="14" font-weight="bold">Cursor</text><animateMotion dur="23s" begin="-7.6s" repeatCount="indefinite" path="M 500 200 A 220 140 0 1 1 500 480 A 220 140 0 1 1 500 200"/></g>
+ <g><rect x="-58" y="-19" width="116" height="38" rx="12" fill="#263657" stroke="#ea4b71"/><text x="0" y="5" text-anchor="middle" fill="#f2f5ff" font-family="Arial,sans-serif" font-size="14" font-weight="bold">n8n</text><animateMotion dur="23s" begin="-11.5s" repeatCount="indefinite" path="M 500 200 A 220 140 0 1 1 500 480 A 220 140 0 1 1 500 200"/></g>
+ <g><rect x="-58" y="-19" width="116" height="38" rx="12" fill="#263657" stroke="#19a6a0"/><text x="0" y="5" text-anchor="middle" fill="#f2f5ff" font-family="Arial,sans-serif" font-size="14" font-weight="bold">Bubble</text><animateMotion dur="23s" begin="-15.3s" repeatCount="indefinite" path="M 500 200 A 220 140 0 1 1 500 480 A 220 140 0 1 1 500 200"/></g>
+ <g><rect x="-58" y="-19" width="116" height="38" rx="12" fill="#263657" stroke="#ff6b35"/><text x="0" y="5" text-anchor="middle" fill="#f2f5ff" font-family="Arial,sans-serif" font-size="14" font-weight="bold">Xano</text><animateMotion dur="23s" begin="-19.1s" repeatCount="indefinite" path="M 500 200 A 220 140 0 1 1 500 480 A 220 140 0 1 1 500 200"/></g>
 </g>
-<rect x="48" y="470" width="804" height="1" fill="url(#edge)" opacity=".6"/>
-<text class="category" x="50" y="510">FRONTEND</text>
-<g><rect x="168" y="490" width="80" height="30" rx="15" fill="#247bff" fill-opacity=".13" stroke="#247bff" stroke-opacity=".55"/><text class="chiptext" x="208" y="510" text-anchor="middle">React</text></g>
-<g><rect x="258" y="490" width="88" height="30" rx="15" fill="#ff354f" fill-opacity=".12" stroke="#ff354f" stroke-opacity=".55"/><text class="chiptext" x="302" y="510" text-anchor="middle">Next.js</text></g>
-<g><rect x="356" y="490" width="112" height="30" rx="15" fill="#247bff" fill-opacity=".13" stroke="#247bff" stroke-opacity=".55"/><text class="chiptext" x="412" y="510" text-anchor="middle">TypeScript</text></g>
-<g><rect x="478" y="490" width="110" height="30" rx="15" fill="#ff354f" fill-opacity=".12" stroke="#ff354f" stroke-opacity=".55"/><text class="chiptext" x="533" y="510" text-anchor="middle">JavaScript</text></g>
-<g><rect x="598" y="490" width="130" height="30" rx="15" fill="#247bff" fill-opacity=".13" stroke="#247bff" stroke-opacity=".55"/><text class="chiptext" x="663" y="510" text-anchor="middle">Tailwind CSS</text></g>
-<text class="category" x="50" y="565">BACKEND &amp; DATA</text>
-<g><rect x="205" y="545" width="100" height="30" rx="15" fill="#ff354f" fill-opacity=".12" stroke="#ff354f" stroke-opacity=".55"/><text class="chiptext" x="255" y="565" text-anchor="middle">Node.js</text></g>
-<g><rect x="315" y="545" width="100" height="30" rx="15" fill="#247bff" fill-opacity=".13" stroke="#247bff" stroke-opacity=".55"/><text class="chiptext" x="365" y="565" text-anchor="middle">NestJS</text></g>
-<g><rect x="425" y="545" width="112" height="30" rx="15" fill="#ff354f" fill-opacity=".12" stroke="#ff354f" stroke-opacity=".55"/><text class="chiptext" x="481" y="565" text-anchor="middle">PostgreSQL</text></g>
-<g><rect x="547" y="545" width="98" height="30" rx="15" fill="#247bff" fill-opacity=".13" stroke="#247bff" stroke-opacity=".55"/><text class="chiptext" x="596" y="565" text-anchor="middle">MongoDB</text></g>
-<g><rect x="655" y="545" width="100" height="30" rx="15" fill="#ff354f" fill-opacity=".12" stroke="#ff354f" stroke-opacity=".55"/><text class="chiptext" x="705" y="565" text-anchor="middle">Supabase</text></g>
-<text class="category" x="50" y="620">AI &amp; AUTOMATION</text>
-<g><rect x="205" y="600" width="92" height="30" rx="15" fill="#247bff" fill-opacity=".13" stroke="#247bff" stroke-opacity=".55"/><text class="chiptext" x="251" y="620" text-anchor="middle">OpenAI</text></g>
-<g><rect x="307" y="600" width="90" height="30" rx="15" fill="#ff354f" fill-opacity=".12" stroke="#ff354f" stroke-opacity=".55"/><text class="chiptext" x="352" y="620" text-anchor="middle">Claude</text></g>
-<g><rect x="407" y="600" width="70" height="30" rx="15" fill="#247bff" fill-opacity=".13" stroke="#247bff" stroke-opacity=".55"/><text class="chiptext" x="442" y="620" text-anchor="middle">n8n</text></g>
-<g><rect x="487" y="600" width="85" height="30" rx="15" fill="#ff354f" fill-opacity=".12" stroke="#ff354f" stroke-opacity=".55"/><text class="chiptext" x="529" y="620" text-anchor="middle">Make</text></g>
-<g><rect x="582" y="600" width="90" height="30" rx="15" fill="#247bff" fill-opacity=".13" stroke="#247bff" stroke-opacity=".55"/><text class="chiptext" x="627" y="620" text-anchor="middle">Bubble</text></g>
-<g><rect x="682" y="600" width="82" height="30" rx="15" fill="#ff354f" fill-opacity=".12" stroke="#ff354f" stroke-opacity=".55"/><text class="chiptext" x="723" y="620" text-anchor="middle">Xano</text></g>
-<text class="category" x="50" y="675">DEVELOPER TOOLS</text>
-<g><rect x="205" y="655" width="80" height="30" rx="15" fill="#247bff" fill-opacity=".13" stroke="#247bff" stroke-opacity=".55"/><text class="chiptext" x="245" y="675" text-anchor="middle">Git</text></g>
-<g><rect x="295" y="655" width="90" height="30" rx="15" fill="#ff354f" fill-opacity=".12" stroke="#ff354f" stroke-opacity=".55"/><text class="chiptext" x="340" y="675" text-anchor="middle">Docker</text></g>
-<g><rect x="395" y="655" width="100" height="30" rx="15" fill="#247bff" fill-opacity=".13" stroke="#247bff" stroke-opacity=".55"/><text class="chiptext" x="445" y="675" text-anchor="middle">Vercel</text></g>
-<g><rect x="505" y="655" width="115" height="30" rx="15" fill="#ff354f" fill-opacity=".12" stroke="#ff354f" stroke-opacity=".55"/><text class="chiptext" x="562" y="675" text-anchor="middle">Postman</text></g>
-<g><rect x="630" y="655" width="115" height="30" rx="15" fill="#247bff" fill-opacity=".13" stroke="#247bff" stroke-opacity=".55"/><text class="chiptext" x="687" y="675" text-anchor="middle">VS Code</text></g>
-<rect x=".75" y=".75" width="898.5" height="788.5" rx="25" fill="none" stroke="url(#edge)" stroke-opacity=".7"/>
+<text x="500" y="625" text-anchor="middle" fill="#9eafd0" font-family="Arial,sans-serif" font-size="13">Frontend  ·  Backend  ·  AI &amp; Automation  ·  No-Code</text>
 </svg>
