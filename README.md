@@ -27,52 +27,39 @@ I'm particularly interested in AI-native development and agentic coding workflow
 
 ---
 
+## ✨ Animated Technology Showcase
+
+<div align="center">
+  <img src="./assets/tech-stack-showcase.svg" width="100%" alt="Animated glass-style technology and project showcase" />
+</div>
+
+The showcase above highlights my core stack and selected work. The cards are animated; use the project links below to explore each project.
+
 ## 🛠️ Technologies & Tools
 
-**Frontend**
+**Frontend:** React · Next.js · TypeScript · JavaScript · HTML · CSS · Tailwind CSS
 
-![My Skills](https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,html,css,tailwind)
+**Backend & Databases:** Node.js · Express · NestJS · Python · Django · PostgreSQL · MongoDB · Supabase
 
-**Backend & Databases**
+**AI, Automation & No-Code:** OpenAI · Claude Code · Cursor · n8n · Make · Bubble.io · Xano
 
-![My Skills](https://skillicons.dev/icons?i=nodejs,express,nestjs,python,django,postgres,mongodb,supabase)
-
-**Development & AI Tools**
-
-![My Skills](https://skillicons.dev/icons?i=git,github,docker,vercel,vscode,postman)
-
-![Bubble](https://img.shields.io/badge/Bubble.io-101D2D?style=flat)
-![Xano](https://img.shields.io/badge/Xano-FF6B35?style=flat)
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat)
-![Make](https://img.shields.io/badge/Make-6D00CC?style=flat)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat)
+**Developer Tools:** Git · GitHub · Docker · Vercel · VS Code · Postman
 
 ---
 
 ## 🌟 Featured Projects
 
-### [Codnexia](https://codnexia.uk)
-AI-powered recruitment and digital solutions.
-- AI-assisted recruitment workflows.
-- Resume parsing and candidate evaluation.
-- Full-stack application development.
+<div align="center">
 
-### [DevFlow](https://github.com/benjaminbii/devflow)
-Developer productivity and project management platform.
-- Projects and task management.
-- Learning goals, notes, and progress tracking.
-- Built with TypeScript.
+| Project | What it is | Explore |
+|---|---|---|
+| **Codnexia** | AI-assisted recruitment and digital solutions | [Website](https://codnexia.uk) |
+| **DevFlow** | Developer productivity and project management | [GitHub](https://github.com/benjaminbii/devflow) |
+| **E-commerce Application** | Full-stack e-commerce project | [GitHub](https://github.com/benjaminbii/ecommerce) |
+| **Family Movie Watchlist API** | JavaScript backend/API project | [GitHub](https://github.com/benjaminbii/build-a-family-movie-watchlist-api) |
+| **Portfolio** | More about my work and experience | [Visit](https://portfolio-lake-two-4yomoq0dnp.vercel.app) |
 
-### [E-commerce Application](https://github.com/benjaminbii/ecommerce)
-An e-commerce project demonstrating modern application development.
-
-### [Family Movie Watchlist API](https://github.com/benjaminbii/build-a-family-movie-watchlist-api)
-A JavaScript backend project.
-
-### [My Portfolio](https://portfolio-lake-two-4yomoq0dnp.vercel.app)
-Explore my work, projects, and development experience.
+</div>
 
 ---
 
