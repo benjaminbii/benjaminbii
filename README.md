@@ -27,17 +27,17 @@ I'm particularly interested in AI-native development and agentic coding workflow
 
 ---
 
-## 🪐 My Technology Orbit
+## 🔗 My Connected Technology Network
 
 <div align="center">
-  <img src="./assets/tech-stack-showcase.svg" width="100%" alt="Animated orbit of my frontend, backend, AI and no-code technologies" />
+  <img src="./assets/tech-stack-showcase.svg" width="100%" alt="Animated connected technology network with popping technology badges" />
 </div>
 
 ## 🛠️ Technologies & Tools
 
 **Frontend:** React · Next.js · TypeScript · JavaScript · HTML · CSS · Tailwind CSS
 
-**Backend & Databases:** Node.js · Express · NestJS · Python · Django · PostgreSQL · MongoDB · Supabase
+**Backend & Databases:** Node.js · Express · NestJS · PHP · Python · Django · PostgreSQL · MongoDB · Supabase
 
 **AI, Automation & No-Code:** OpenAI · Claude Code · Cursor · n8n · Make · Bubble.io · Xano
 
