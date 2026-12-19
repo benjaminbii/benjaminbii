@@ -27,13 +27,11 @@ I'm particularly interested in AI-native development and agentic coding workflow
 
 ---
 
-## ✨ Animated Technology Showcase
+## 🪐 My Technology Orbit
 
 <div align="center">
-  <img src="./assets/tech-stack-showcase.svg" width="100%" alt="Animated glass-style technology and project showcase" />
+  <img src="./assets/tech-stack-showcase.svg" width="100%" alt="Animated orbit of my frontend, backend, AI and no-code technologies" />
 </div>
-
-The showcase above highlights my core stack and selected work. The cards are animated; use the project links below to explore each project.
 
 ## 🛠️ Technologies & Tools
 
