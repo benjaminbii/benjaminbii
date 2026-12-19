@@ -29,6 +29,8 @@ I'm particularly interested in AI-native development and agentic coding workflow
 
 ## 🛠️ My Tech Stack
 
+![Technology network](./assets/tech-network-authentic.svg?v=4)
+
 <div align="center">
   <img src="./assets/tech-network-inline.svg?v=3" width="100%" alt="Animated embedded technology logos connected in a glowing network" />
 </div>
